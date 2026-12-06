@@ -1,25 +1,24 @@
-const welcomeButton = document.querySelector('#welcomeButton');
-const welcomeMessage = document.querySelector('#welcomeMessage');
-const themeToggle = document.querySelector('#themeToggle');
-const themeIcon = document.querySelector('#themeIcon');
-const tableToggle = document.querySelector('#tableToggle');
-const tableContainer = document.querySelector('#tableContainer');
+const welcomeButton = document.getElementById('welcomeButton');
+const welcomeText = document.getElementById('welcomeText');
+const themeButton = document.getElementById('themeButton');
+const tableButton = document.getElementById('tableButton');
+const tableBox = document.getElementById('tableBox');
 
-welcomeButton?.addEventListener('click', () => {
-  welcomeMessage.textContent = 'مرحبًا بك! استكشف الأقسام وتعرّف إلى كيف يمكن للتقنية أن تخدم التعلّم.';
-  welcomeButton.querySelector('span:first-child').textContent = 'سعيدون بزيارتك';
-  welcomeButton.querySelector('span:last-child').textContent = '✓';
+welcomeButton.addEventListener('click', function () {
+  welcomeText.textContent = 'أهلًا بك في صفحتي البحثية. أتمنى أن تجد المعلومات مفيدة.';
+  welcomeButton.textContent = 'تم الترحيب بك';
 });
 
-themeToggle?.addEventListener('click', () => {
-  const isDark = document.body.classList.toggle('dark-mode');
-  themeToggle.setAttribute('aria-pressed', String(isDark));
-  themeIcon.textContent = isDark ? '☾' : '☼';
-  themeToggle.setAttribute('aria-label', isDark ? 'تفعيل المظهر الفاتح' : 'تفعيل المظهر الداكن');
+themeButton.addEventListener('click', function () {
+  document.body.classList.toggle('dark');
 });
 
-tableToggle?.addEventListener('click', () => {
-  const isHidden = tableContainer.classList.toggle('is-hidden');
-  tableToggle.setAttribute('aria-expanded', String(!isHidden));
-  tableToggle.textContent = isHidden ? 'إظهار الجدول' : 'إخفاء الجدول';
+tableButton.addEventListener('click', function () {
+  tableBox.classList.toggle('hidden');
+
+  if (tableBox.classList.contains('hidden')) {
+    tableButton.textContent = 'إظهار الجدول';
+  } else {
+    tableButton.textContent = 'إخفاء الجدول';
+  }
 });
