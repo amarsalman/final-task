@@ -3,410 +3,67 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="بحث بسيط عن استخدام الذكاء الاصطناعي في التعليم">
   <title>الذكاء الاصطناعي في التعليم</title>
   <style>
-* {
-  box-sizing: border-box;
-}
-
-:root {
-  --main-color: #315c9b;
-  --light-color: #eef4fb;
-  --text-color: #243447;
-  --gray-color: #667085;
-  --white: #ffffff;
-  --border-color: #d9e2ec;
-}
-
-body {
-  margin: 0;
-  color: var(--text-color);
-  background-color: #f8fafc;
-  font-family: Arial, Tahoma, sans-serif;
-  line-height: 1.8;
-}
-
-body.dark {
-  --text-color: #edf2f7;
-  --gray-color: #c0cad6;
-  --white: #172235;
-  --light-color: #22344d;
-  --border-color: #3a4d68;
-  background-color: #101927;
-}
-
-.container {
-  width: 90%;
-  max-width: 1050px;
-  margin: auto;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-button {
-  font-family: inherit;
-  cursor: pointer;
-}
-
-header {
-  background-color: var(--white);
-  border-bottom: 1px solid var(--border-color);
-}
-
-.nav-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 70px;
-  gap: 20px;
-}
-
-.logo {
-  color: var(--main-color);
-  font-size: 22px;
-  font-weight: bold;
-}
-
-nav {
-  display: flex;
-  gap: 22px;
-  color: var(--gray-color);
-  font-size: 14px;
-}
-
-nav a:hover,
-footer a:hover {
-  color: var(--main-color);
-}
-
-.small-button,
-.main-button {
-  color: var(--white);
-  background-color: var(--main-color);
-  border: 0;
-  border-radius: 6px;
-  padding: 9px 14px;
-  font-size: 13px;
-}
-
-.small-button:hover,
-.main-button:hover {
-  background-color: #244879;
-}
-
-.hero {
-  padding: 75px 0;
-  background-color: var(--light-color);
-}
-
-.hero-content {
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  align-items: center;
-  gap: 60px;
-}
-
-.label {
-  margin: 0 0 10px;
-  color: var(--main-color);
-  font-size: 13px;
-  font-weight: bold;
-}
-
-h1,
-h2,
-h3 {
-  margin-top: 0;
-  line-height: 1.35;
-}
-
-h1 {
-  margin-bottom: 18px;
-  color: var(--main-color);
-  font-size: 46px;
-}
-
-h2 {
-  margin-bottom: 22px;
-  font-size: 30px;
-}
-
-h3 {
-  font-size: 20px;
-}
-
-.intro {
-  max-width: 600px;
-  margin-bottom: 25px;
-  color: var(--gray-color);
-}
-
-.message {
-  min-height: 30px;
-  margin: 15px 0 0;
-  color: #26734d;
-  font-size: 14px;
-  font-weight: bold;
-}
-
-.hero-box {
-  padding: 35px 25px;
-  color: var(--white);
-  background-color: var(--main-color);
-  border-radius: 10px;
-  text-align: center;
-}
-
-.hero-box h2 {
-  margin-bottom: 8px;
-  color: var(--white);
-  font-size: 25px;
-}
-
-.hero-box p {
-  margin-bottom: 0;
-  color: #e4edf8;
-  font-size: 14px;
-}
-
-.circle {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 85px;
-  height: 85px;
-  margin: 0 auto 20px;
-  color: var(--main-color);
-  background-color: var(--white);
-  border-radius: 50%;
-  font-size: 25px;
-  font-weight: bold;
-}
-
-.section {
-  padding: 75px 0;
-}
-
-.two-columns {
-  display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  gap: 70px;
-}
-
-.two-columns p {
-  color: var(--gray-color);
-}
-
-.light-section {
-  background-color: var(--light-color);
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  margin-top: 30px;
-}
-
-.card {
-  min-height: 190px;
-  padding: 25px;
-  background-color: var(--white);
-  border: 1px solid var(--border-color);
-  border-radius: 8px;
-}
-
-.card h3 {
-  color: var(--main-color);
-}
-
-.card p {
-  margin-bottom: 0;
-  color: var(--gray-color);
-  font-size: 14px;
-}
-
-.tips-list p {
-  display: flex;
-  align-items: flex-start;
-  gap: 13px;
-  margin: 0 0 16px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--border-color);
-}
-
-.tips-list span {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 27px;
-  width: 27px;
-  height: 27px;
-  color: var(--white);
-  background-color: var(--main-color);
-  border-radius: 50%;
-  font-size: 13px;
-}
-
-.table-section {
-  padding-top: 20px;
-}
-
-.table-title {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.table-box {
-  overflow-x: auto;
-  background-color: var(--white);
-  border: 1px solid var(--border-color);
-  border-radius: 8px;
-}
-
-.table-box.hidden {
-  display: none;
-}
-
-table {
-  width: 100%;
-  min-width: 600px;
-  border-collapse: collapse;
-  text-align: right;
-}
-
-th,
-td {
-  padding: 14px 18px;
-  border-bottom: 1px solid var(--border-color);
-  font-size: 14px;
-}
-
-thead {
-  color: var(--main-color);
-  background-color: var(--light-color);
-}
-
-tbody tr:last-child td {
-  border-bottom: 0;
-}
-
-footer {
-  padding: 22px 0;
-  color: var(--gray-color);
-  background-color: var(--white);
-  border-top: 1px solid var(--border-color);
-  font-size: 13px;
-}
-
-.footer-content {
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-}
-
-@media (max-width: 700px) {
-  .nav-bar {
-    flex-wrap: wrap;
-    padding: 12px 0;
-  }
-
-  nav {
-    order: 3;
-    width: 100%;
-    justify-content: center;
-    gap: 14px;
-    font-size: 12px;
-  }
-
-  .hero {
-    padding: 50px 0;
-  }
-
-  .hero-content,
-  .two-columns {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
-  h1 {
-    font-size: 36px;
-  }
-
-  h2 {
-    font-size: 26px;
-  }
-
-  .cards {
-    grid-template-columns: 1fr;
-  }
-
-  .table-title,
-  .footer-content {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-}
-
+    * { box-sizing: border-box; }
+    :root { --blue:#315c9b; --light:#eef4fb; --text:#243447; --gray:#667085; --white:#fff; }
+    body { margin:0; color:var(--text); background:#f8fafc; font-family:Arial,Tahoma,sans-serif; line-height:1.8; }
+    body.dark { --text:#edf2f7; --gray:#c0cad6; --white:#172235; --light:#22344d; background:#101927; }
+    .container { width:90%; max-width:1000px; margin:auto; }
+    header { background:var(--white); border-bottom:1px solid #d9e2ec; }
+    .nav { display:flex; align-items:center; justify-content:space-between; min-height:65px; gap:15px; }
+    .logo { color:var(--blue); font-size:22px; font-weight:bold; }
+    nav { display:flex; gap:20px; color:var(--gray); font-size:14px; }
+    a { color:inherit; text-decoration:none; }
+    a:hover { color:var(--blue); }
+    button { color:var(--white); background:var(--blue); border:0; border-radius:5px; padding:9px 14px; font-family:inherit; cursor:pointer; }
+    button:hover { background:#244879; }
+    .hero { padding:65px 0; background:var(--light); }
+    .hero-grid,.about { display:grid; grid-template-columns:1.2fr .8fr; align-items:center; gap:50px; }
+    .label { margin:0 0 8px; color:var(--blue); font-size:13px; font-weight:bold; }
+    h1,h2,h3 { margin-top:0; line-height:1.35; }
+    h1 { color:var(--blue); font-size:44px; }
+    h2 { font-size:29px; }
+    .intro,.about p,.card p { color:var(--gray); }
+    .intro { max-width:600px; margin-bottom:22px; }
+    #welcomeText { min-height:28px; margin:12px 0 0; color:#26734d; font-weight:bold; }
+    .hero-box { padding:30px 22px; color:var(--white); background:var(--blue); border-radius:9px; text-align:center; }
+    .hero-box h2 { font-size:24px; }
+    .hero-box p { margin:0; color:#e4edf8; font-size:14px; }
+    .circle { display:grid; place-items:center; width:75px; height:75px; margin:0 auto 15px; color:var(--blue); background:var(--white); border-radius:50%; font-size:23px; font-weight:bold; }
+    section { padding:65px 0; }
+    .light-section { background:var(--light); }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:25px; }
+    .card { padding:22px; background:var(--white); border:1px solid #d9e2ec; border-radius:7px; }
+    .card h3 { color:var(--blue); font-size:19px; }
+    .card p { margin:0; font-size:14px; }
+    @media (max-width:700px) {
+      .nav { flex-wrap:wrap; padding:10px 0; }
+      nav { order:3; width:100%; justify-content:center; font-size:12px; }
+      .hero-grid,.about,.cards { grid-template-columns:1fr; }
+      .hero { padding:45px 0; }
+      h1 { font-size:35px; }
+    }
   </style>
-  <script>
-const welcomeButton = document.getElementById('welcomeButton');
-const welcomeText = document.getElementById('welcomeText');
-const themeButton = document.getElementById('themeButton');
-const tableButton = document.getElementById('tableButton');
-const tableBox = document.getElementById('tableBox');
-
-welcomeButton.addEventListener('click', function () {
-  welcomeText.textContent = 'أهلًا بك في صفحتي البحثية. أتمنى أن تجد المعلومات مفيدة.';
-  welcomeButton.textContent = 'تم الترحيب بك';
-});
-
-themeButton.addEventListener('click', function () {
-  document.body.classList.toggle('dark');
-});
-
-tableButton.addEventListener('click', function () {
-  tableBox.classList.toggle('hidden');
-
-  if (tableBox.classList.contains('hidden')) {
-    tableButton.textContent = 'إظهار الجدول';
-  } else {
-    tableButton.textContent = 'إخفاء الجدول';
-  }
-});
-
-  </script>
 </head>
 <body>
   <header>
-    <div class="container nav-bar">
+    <div class="container nav">
       <a class="logo" href="#home">بحثي</a>
-      <nav>
-        <a href="#about">عن الموضوع</a>
-        <a href="#uses">الاستخدامات</a>
-        <a href="#tips">نصائح</a>
-      </nav>
-      <button id="themeButton" class="small-button" type="button">تغيير اللون</button>
+      <nav><a href="#about">عن الموضوع</a><a href="#uses">الاستخدامات</a></nav>
+      <button id="themeButton" type="button">تغيير اللون</button>
     </div>
   </header>
 
   <main id="home">
     <section class="hero">
-      <div class="container hero-content">
+      <div class="container hero-grid">
         <div>
           <p class="label">التكليف النهائي</p>
           <h1>الذكاء الاصطناعي في التعليم</h1>
-          <p class="intro">
-            في هذه الصفحة أقدم فكرة مختصرة عن طريقة استخدام الذكاء الاصطناعي في التعليم، وبعض فوائده والأمور التي يجب الانتباه لها.
-          </p>
-          <button id="welcomeButton" class="main-button" type="button">اضغط هنا للترحيب</button>
-          <p id="welcomeText" class="message" aria-live="polite"></p>
+          <p class="intro">يتحدث هذا البحث بشكل مختصر عن استخدام الذكاء الاصطناعي في التعليم وبعض فوائده.</p>
+          <button id="welcomeButton" type="button">اضغط هنا للترحيب</button>
+          <p id="welcomeText"></p>
         </div>
         <div class="hero-box">
           <div class="circle">AI</div>
@@ -416,104 +73,41 @@ tableButton.addEventListener('click', function () {
       </div>
     </section>
 
-    <section id="about" class="section">
-      <div class="container two-columns">
+    <section id="about">
+      <div class="container about">
+        <div><p class="label">01 - عن الموضوع</p><h2>ما هو الذكاء الاصطناعي؟</h2></div>
         <div>
-          <p class="label">01 - عن الموضوع</p>
-          <h2>ما هو الذكاء الاصطناعي؟</h2>
-        </div>
-        <div>
-          <p>
-            الذكاء الاصطناعي هو مجموعة من البرامج التي تستطيع تنفيذ بعض المهام بطريقة تشبه تفكير الإنسان، مثل فهم النصوص أو تحليل المعلومات.
-          </p>
-          <p>
-            في التعليم يمكن استخدامه للمساعدة في شرح الدروس، وتصحيح بعض الإجابات، وتقديم أفكار تناسب مستوى الطالب.
-          </p>
+          <p>الذكاء الاصطناعي هو برامج تستطيع تنفيذ بعض المهام بطريقة تشبه تفكير الإنسان، مثل فهم النصوص وتحليل المعلومات.</p>
+          <p>في التعليم يمكن استخدامه لشرح الدروس، وتصحيح بعض الإجابات، وتقديم أفكار تناسب مستوى الطالب.</p>
         </div>
       </div>
     </section>
 
-    <section id="uses" class="section light-section">
+    <section id="uses" class="light-section">
       <div class="container">
         <p class="label">02 - الاستخدامات</p>
         <h2>كيف يمكن أن يفيدنا؟</h2>
         <div class="cards">
-          <article class="card">
-            <h3>شرح الدروس</h3>
-            <p>يمكن أن يشرح الفكرة بأكثر من طريقة إذا لم يفهم الطالب الشرح الأول.</p>
-          </article>
-          <article class="card">
-            <h3>تنظيم الوقت</h3>
-            <p>يساعد الطالب على ترتيب خطة للمذاكرة وتقسيم المهام الكبيرة إلى خطوات.</p>
-          </article>
-          <article class="card">
-            <h3>التدريب</h3>
-            <p>يمكن استخدامه لعمل أسئلة تدريبية ومراجعة المعلومات قبل الاختبار.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="tips" class="section">
-      <div class="container two-columns">
-        <div>
-          <p class="label">03 - نصائح مهمة</p>
-          <h2>استخدام التقنية بشكل صحيح</h2>
-        </div>
-        <div class="tips-list">
-          <p><span>1</span> التأكد من المعلومات وعدم نسخ أي إجابة مباشرة دون مراجعتها.</p>
-          <p><span>2</span> استخدام الذكاء الاصطناعي للمساعدة في الفهم وليس بدلًا من التعلم.</p>
-          <p><span>3</span> عدم كتابة البيانات الشخصية في أي أداة غير موثوقة.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section table-section">
-      <div class="container">
-        <div class="table-title">
-          <div>
-            <p class="label">04 - ملخص</p>
-            <h2>الفرص والتحديات</h2>
-          </div>
-          <button id="tableButton" class="small-button" type="button">إخفاء الجدول</button>
-        </div>
-        <div id="tableBox" class="table-box">
-          <table>
-            <thead>
-              <tr>
-                <th>الجانب</th>
-                <th>الفائدة</th>
-                <th>ما يجب الانتباه له</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>شرح الدروس</td>
-                <td>شرح مبسط وسريع</td>
-                <td>مراجعة صحة الشرح</td>
-              </tr>
-              <tr>
-                <td>حل الأسئلة</td>
-                <td>تدريب إضافي</td>
-                <td>عدم الاعتماد عليه دائمًا</td>
-              </tr>
-              <tr>
-                <td>تنظيم الدراسة</td>
-                <td>خطة أوضح للوقت</td>
-                <td>الخطة تناسب الطالب نفسه</td>
-              </tr>
-            </tbody>
-          </table>
+          <article class="card"><h3>شرح الدروس</h3><p>شرح الفكرة بأكثر من طريقة إذا لم يفهم الطالب الشرح الأول.</p></article>
+          <article class="card"><h3>تنظيم الوقت</h3><p>ترتيب خطة للمذاكرة وتقسيم المهام الكبيرة إلى خطوات.</p></article>
+          <article class="card"><h3>التدريب</h3><p>عمل أسئلة تدريبية ومراجعة المعلومات قبل الاختبار.</p></article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-content">
-      <p>إعداد طالب - صفحة بحثية بسيطة</p>
-      <a href="#home">العودة للأعلى</a>
-    </div>
-  </footer>
+  <script>
+    const welcomeButton = document.getElementById('welcomeButton');
+    const welcomeText = document.getElementById('welcomeText');
+    const themeButton = document.getElementById('themeButton');
+
+    welcomeButton.onclick = function () {
+      welcomeText.textContent = 'أهلًا بك في صفحتي البحثية، أتمنى أن تجد المعلومات مفيدة.';
+    };
+
+    themeButton.onclick = function () {
+      document.body.classList.toggle('dark');
+    };
+  </script>
 </body>
 </html>
